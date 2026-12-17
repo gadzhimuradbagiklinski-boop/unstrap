@@ -6,6 +6,7 @@ import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -22,6 +23,7 @@ import androidx.lifecycle.repeatOnLifecycle
 import org.openstrap.app.ui.components.Motion
 import org.openstrap.app.ui.components.rememberAnimationsOn
 import org.openstrap.app.ui.glow.ChipSpec
+import org.openstrap.app.ui.theme.Space
 
 /**
  * The strap's state as a dot in colour with a soft glow that swells and settles ([strapDotLook]), on and on while it is
@@ -57,7 +59,7 @@ internal fun StrapDot(dot: StrapChip.Dot, busy: Boolean = false) {
         }
     }
     Box(
-        Modifier.size(ChipSpec.Dot).drawBehind {
+        Modifier.padding(end = GlowRoom).size(ChipSpec.Dot).drawBehind {
             val r = size.minDimension / 2
             if (look.hollow) {
                 val line = HollowLine.toPx()
@@ -75,7 +77,10 @@ internal fun StrapDot(dot: StrapChip.Dot, busy: Boolean = false) {
 
 // The glow's radius against the dot's, and how strong it is, at rest and at the top of a breath.
 private const val GLOW_REST = 1.3f
-private const val GLOW_FULL = 2.4f
+private const val GLOW_FULL = 2f
 private const val GLOW_REST_ALPHA = 0.12f
 private const val GLOW_FULL_ALPHA = 0.42f
 private val HollowLine = 1.5.dp
+
+/** Added to the chip's gap, so the glow at its widest stays clear of the words. */
+private val GlowRoom = Space.S2
