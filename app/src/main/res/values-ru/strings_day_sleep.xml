@@ -1,0 +1,145 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <string name="day_sleep_night_label_day">%1$s, среднее во время сна</string>
+    <string name="day_sleep_night_label_week">%1$s, среднее за 7 ночей</string>
+    <string name="day_sleep_night_label_month_nights">%1$s, за последние 30 ночей</string>
+    <string name="day_sleep_night_label_month_days">%1$s, за последние 30 дней, днём и ночью</string>
+    <string name="day_sleep_night_label_year_nights">%1$s, за последние 12 месяцев</string>
+    <string name="day_sleep_night_label_year_days">%1$s, за последние 12 месяцев, днём и ночью</string>
+
+    <string name="day_sleep_no_sleep">Нет сна</string>
+    <string name="day_sleep_none_last_night">Данные о сне отсутствуют</string>
+    <string name="day_sleep_none_that_night">Данные о сне отсутствуют</string>
+    <string name="day_sleep_no_reading">Пока нет данных</string>
+    <string name="day_sleep_not_measured_last_night">Прошлой ночью не измерялось</string>
+    <string name="day_sleep_not_measured_that_night">В эту ночь не измерялось</string>
+
+    <string name="day_sleep_heart_lowest_last_night">Минимум %1$d уд/мин в %2$s прошлой ночью, среднее во сне — %3$d уд/мин.</string>
+    <string name="day_sleep_heart_lowest_that_night">Минимум %1$d уд/мин в %2$s в эту ночь, среднее во сне — %3$d уд/мин.</string>
+    <string name="day_sleep_heart_average_last_night">%1$d уд/мин в среднем во время сна прошлой ночью.</string>
+    <string name="day_sleep_heart_average_that_night">%1$d уд/мин в среднем во время сна в эту ночь.</string>
+    <string name="day_sleep_heart_week_one">Пока есть данные о пульсе только за одну из последних 7 ночей.</string>
+    <string name="day_sleep_heart_week">Средний пульс во сне за последние 7 ночей — %1$d уд/мин, диапазон от %2$d до %3$d.</string>
+
+    <string name="day_sleep_score_label_last_night">прошлой ночью</string>
+    <string name="day_sleep_score_label_that_night">в эту ночь</string>
+    <string name="day_sleep_score_label_adjusted">%1$s, скорректировано</string>
+    <string name="day_sleep_no_score">Нет оценки</string>
+    <string name="day_sleep_no_score_last_night">Браслет не предоставил оценку</string>
+    <string name="day_sleep_no_score_that_night">Браслет не предоставил оценку</string>
+    <string name="day_sleep_headline_sentence">%1$s.</string>
+
+    <string name="day_sleep_factor_time_asleep">Продолжительность сна</string>
+    <string name="day_sleep_factor_staying_asleep">Непрерывность сна</string>
+    <string name="day_sleep_factor_asleep_detail">%1$s из %2$s</string>
+    <string name="day_sleep_factor_awake_detail">%1$s бодрствования после засыпания</string>
+    <string name="day_sleep_factor_helping">Положительное влияние</string>
+    <string name="day_sleep_factor_good">В норме</string>
+    <string name="day_sleep_factor_fair">Немного ниже нормы</string>
+    <string name="day_sleep_factor_low">Ниже нормы</string>
+
+    <string name="day_sleep_fell_asleep">Заснул</string>
+    <string name="day_sleep_woke">Проснулся</string>
+    <string name="day_sleep_asleep">Сон</string>
+
+    <string name="day_sleep_regularity_label">последние 7 ночей</string>
+    <string name="day_sleep_regularity_learning">Обучение</string>
+    <string name="day_sleep_regularity_very_regular">На этой неделе режим сна был очень стабильным. Время сна почти не менялось.</string>
+    <string name="day_sleep_regularity_regular">На этой неделе режим сна был стабильным. В большинстве дней время сна было похожим.</string>
+    <string name="day_sleep_regularity_fair">На этой неделе режим сна был умеренно стабильным. В некоторые дни время сна менялось.</string>
+    <string name="day_sleep_regularity_irregular">На этой неделе режим сна был нерегулярным. Время сна заметно менялось изо дня в день.</string>
+    <string name="day_sleep_regularity_midpoint">Середина вашего сна смещалась примерно на %1$s в течение недели. Для полной оценки нужны дополнительные данные.</string>
+    <string name="day_sleep_regularity_needs">Для оценки регулярности нужно носить браслет круглосуточно примерно 5 дней.</string>
+
+    <string name="day_sleep_bedtime_last_night">Прошлой ночью вы заснули в %1$s и проснулись в %2$s.</string>
+    <string name="day_sleep_bedtime_last_night_usual">Прошлой ночью вы заснули в %1$s, почти как обычно, и проснулись в %2$s.</string>
+    <string name="day_sleep_bedtime_last_night_later">Прошлой ночью вы заснули в %1$s, на %3$s позже обычного, и проснулись в %2$s.</string>
+    <string name="day_sleep_bedtime_last_night_earlier">Прошлой ночью вы заснули в %1$s, на %3$s раньше обычного, и проснулись в %2$s.</string>
+    <string name="day_sleep_bedtime_that_night">В ту ночь вы заснули в %1$s и проснулись в %2$s.</string>
+    <string name="day_sleep_bedtime_that_night_usual">В ту ночь вы заснули в %1$s, почти как обычно, и проснулись в %2$s.</string>
+    <string name="day_sleep_bedtime_that_night_later">В ту ночь вы заснули в %1$s, на %3$s позже обычного, и проснулись в %2$s.</string>
+    <string name="day_sleep_bedtime_that_night_earlier">В ту ночь вы заснули в %1$s, на %3$s раньше обычного, и проснулись в %2$s.</string>
+    <string name="day_sleep_no_night_last_night">Прошлой ночью данные о сне не записаны.</string>
+    <string name="day_sleep_no_night_that_night">В эту ночь данные о сне не записаны.</string>
+
+    <string name="day_sleep_naps_label_today">дневной сон сегодня</string>
+    <string name="day_sleep_naps_label_that_day">дневной сон в этот день</string>
+    <string name="day_sleep_no_naps">Нет дневного сна</string>
+    <string name="day_sleep_no_naps_today">Сегодня не зарегистрирован</string>
+    <string name="day_sleep_no_naps_that_day">В этот день не зарегистрирован</string>
+    <string name="day_sleep_naps_one">Один дневной сон, %1$s.</string>
+    <string name="day_sleep_naps_many">%1$s, всего %2$s.</string>
+    <string name="day_sleep_nap_heart">Минимум %1$d уд/мин, среднее %2$d уд/мин.</string>
+    <string name="day_sleep_nap_no_stages">Браслет не записал фазы этого дневного сна.</string>
+
+    <string name="day_sleep_times_title_nap">Время дневного сна</string>
+    <string name="day_sleep_times_title_night">Время ночного сна</string>
+    <string name="day_sleep_strap_saw">По данным браслета: %1$s.</string>
+    <string name="day_sleep_times_hint">Во время засыпания пульс снижается, а при пробуждении повышается.</string>
+    <string name="day_sleep_trim_line_night">%1$s, в постели %2$s</string>
+    <string name="day_sleep_trim_line_nap">%1$s, %2$s</string>
+    <string name="day_sleep_stages_cover">Фазы сна охватывают %1$s, зарегистрированные браслетом.</string>
+    <string name="day_sleep_your_times">Ваше время. %1$s</string>
+    <string name="day_sleep_score_from_your_times">Оценка браслета, скорректированная с учётом вашего времени.</string>
+
+    <string name="day_sleep_delete_title_nap">Удалить этот дневной сон?</string>
+    <string name="day_sleep_delete_title_last_night">Удалить сон прошлой ночью?</string>
+    <string name="day_sleep_delete_title_that_night">Удалить сон за эту ночь?</string>
+    <string name="day_sleep_delete_what">Запись не будет учитываться в итогах, оценках и Health Connect. Данные пульса и другие измерения сохранятся.</string>
+    <string name="day_sleep_delete_restore">В течение 7 дней запись можно восстановить в разделе «Удалённый сон» в меню «Вы» → «Ваши данные».</string>
+    <string name="day_sleep_deleted_nap">Дневной сон в %1$s удалён</string>
+    <string name="day_sleep_deleted_last_night">Сон прошлой ночью удалён</string>
+    <string name="day_sleep_deleted_that_night">Сон за эту ночь удалён</string>
+    <string name="day_sleep_no_sleep_title">Данные о сне отсутствуют</string>
+    <string name="day_sleep_deleted_night_last_night">Вы удалили запись %1$s. Утренний показатель восстановления не учитывает её, как будто браслет не использовался.</string>
+    <string name="day_sleep_deleted_night_that_night">Вы удалили запись %1$s. Утренний показатель восстановления за тот день не учитывает её, как будто браслет не использовался.</string>
+    <string name="day_sleep_deleted_label_last_night">Прошлая ночь</string>
+    <string name="day_sleep_deleted_label_that_night">Та ночь</string>
+
+    <string name="day_sleep_deleted_intro">Сон и дневной сон, удалённые за последние 7 дней. Восстановленная запись снова будет учитываться в итогах, оценках и Health Connect.</string>
+    <string name="day_sleep_deleted_foot">Через 7 дней записи будут удалены окончательно, даже если браслет синхронизирует их повторно.</string>
+    <string name="day_sleep_deleted_none">За последние 7 дней ничего не удалено.</string>
+    <string name="day_sleep_deleted_name_nap">Дневной сон, %1$s</string>
+    <string name="day_sleep_deleted_name_night">Ночь, начавшаяся %1$s</string>
+
+    <plurals name="day_sleep_deleted_line">
+        <item quantity="one">%2$s\nОстался %1$d день</item>
+        <item quantity="few">%2$s\nОсталось %1$d дня</item>
+        <item quantity="many">%2$s\nОсталось %1$d дней</item>
+        <item quantity="other">%2$s\nОсталось %1$d дня</item>
+    </plurals>
+
+    <string name="day_sleep_still_nap">Пульс оставался на уровне %1$d уд/мин, как в состоянии покоя. Возможно, это не был дневной сон.</string>
+
+    <plurals name="day_sleep_deleted_count">
+        <item quantity="one">%1$d запись для восстановления</item>
+        <item quantity="few">%1$d записи для восстановления</item>
+        <item quantity="many">%1$d записей для восстановления</item>
+        <item quantity="other">%1$d записи для восстановления</item>
+    </plurals>
+
+    <string name="day_sleep_vital_no_sleep">Данные о сне отсутствуют</string>
+    <string name="day_sleep_vital_no_reading">Пока нет данных</string>
+
+    <plurals name="day_sleep_vital_learning">
+        <item quantity="one">Обучение: %1$d из %2$d ночи</item>
+        <item quantity="few">Обучение: %1$d из %2$d ночей</item>
+        <item quantity="many">Обучение: %1$d из %2$d ночей</item>
+        <item quantity="other">Обучение: %1$d из %2$d ночей</item>
+    </plurals>
+
+    <string name="day_sleep_vital_lowest_heart">Минимальный пульс</string>
+    <string name="day_sleep_vital_lowest_at">В %1$s</string>
+    <string name="day_sleep_vital_average_heart">Средний пульс</string>
+    <string name="day_sleep_vital_while_asleep">Во время сна</string>
+
+    <string name="day_sleep_headline_short_broken">Короткий прерывистый сон</string>
+    <string name="day_sleep_headline_short">Короткий сон</string>
+    <string name="day_sleep_headline_broken">Прерывистый сон</string>
+    <string name="day_sleep_headline_solid">Спокойная ночь</string>
+    <string name="day_sleep_headline_good">Полноценный сон</string>
+    <string name="day_sleep_headline_okay">Неплохая ночь</string>
+
+</resources>
