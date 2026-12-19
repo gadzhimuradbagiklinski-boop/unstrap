@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <string name="glow_sleep_breathing_title">Нарушения дыхания</string>
+    <string name="glow_sleep_last_night">Прошлая ночь</string>
+    <string name="glow_sleep_score_adjusted">%1$s, скорректировано</string>
+    <string name="glow_sleep_restore">Восстановить</string>
+    <string name="glow_sleep_stage_span">%1$s, %2$s, %3$d мин</string>
+    <string name="glow_sleep_vitals_title">Ночные показатели</string>
+    <string name="glow_sleep_regularity_title">Регулярность сна</string>
+    <string name="glow_sleep_last_7_nights">Последние 7 ночей</string>
+    <string name="glow_sleep_regularity_none">Нет данных о сне</string>
+    <string name="glow_sleep_an_hour">в час</string>
+
+    <string name="glow_sleep_scrubbed">%1$s %2$s</string>
+    <string name="glow_sleep_week_average">Среднее за последние 7 ночей</string>
+    <string name="glow_sleep_no_scores">Нет оценок</string>
+    <string name="glow_sleep_in_last_7_nights">За последние 7 ночей</string>
+    <string name="glow_sleep_no_score">Нет оценки</string>
+    <string name="glow_sleep_what_shaped">Что повлияло на оценку</string>
+    <string name="glow_sleep_no_scores_week">За последние 7 ночей оценок сна пока нет.</string>
+    <string name="glow_sleep_adjust_times">Изменить время</string>
+    <string name="glow_sleep_delete_text">%1$s. %2$s</string>
+    <string name="glow_sleep_undo">Отменить</string>
+
+    <string name="glow_sleep_heart_rate">Пульс</string>
+    <string name="glow_sleep_heart_note">Минимум %1$d, среднее %2$d уд/мин</string>
+    <string name="glow_sleep_breathing_note">Среднее %1$s вдохов/мин</string>
+    <string name="glow_sleep_breathing_rate">Частота дыхания</string>
+    <string name="glow_sleep_unit_breaths">вдохов/мин</string>
+    <string name="glow_sleep_scrub_at">%1$s в %2$s</string>
+    <string name="glow_sleep_no_sleep">Нет сна</string>
+    <string name="glow_sleep_none_week">За последние 7 ночей данные о сне отсутствуют.</string>
+    <string name="glow_sleep_usually_asleep">Обычно засыпаете до</string>
+    <string name="glow_sleep_usually_up">Обычно просыпаетесь в</string>
+
+    <string name="glow_sleep_no_naps_today">Сегодня дневной сон не зарегистрирован.</string>
+    <string name="glow_sleep_no_naps_that_day">В этот день дневной сон не зарегистрирован.</string>
+    <string name="glow_sleep_use_strap_times">Использовать время браслета</string>
+    <string name="glow_sleep_naps_none">В этот день дневного сна не было</string>
+    <string name="glow_sleep_after_a_night">После первой ночи</string>
+
+</resources>
