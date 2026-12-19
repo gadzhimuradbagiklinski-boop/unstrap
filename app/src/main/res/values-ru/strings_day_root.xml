@@ -1,0 +1,8 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_tab_today">Сегодня</string>
+    <string name="day_tab_recovery">Восстановление</string>
+    <string name="day_tab_sleep">Сон</string>
+    <string name="day_tab_activity">Активность</string>
+</resources>
