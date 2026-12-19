@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">HELIO</string>
+    <string name="shortcut_run">Начать бег</string>
+    <string name="shortcut_strength">Начать силовую тренировку</string>
+    <string name="shortcut_run_long">Начать пробежку</string>
+    <string name="shortcut_strength_long">Начать силовую тренировку</string>
+    <string name="tile_workout">Начать тренировку</string>
+    <string name="widget_moment_name">Момент</string>
+    <string name="widget_moment_description">Что важно сейчас и как это меняется в течение дня</string>
+    <string name="widget_recovery_name">Восстановление</string>
+    <string name="widget_recovery_description">Восстановление за ночь и факторы, которые на него влияют</string>
+    <string name="widget_steps_name">Шаги</string>
+    <string name="widget_steps_description">Количество шагов за сегодня и ваша цель</string>
+    <string name="widget_sleep_name">Сон</string>
+    <string name="widget_sleep_description">Оценка сна за прошлую ночь, продолжительность и фазы</string>
+    <string name="widget_start_name">Начать тренировку</string>
+    <string name="widget_start_description">Запустите привычную тренировку одним нажатием</string>
+</resources>
