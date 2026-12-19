@@ -1,10 +1,12 @@
+
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
     <string name="day_tab_today">Сегодня</string>
     <string name="day_tab_recovery">Восстановление</string>
     <string name="day_tab_sleep">Сон</string>
     <string name="day_tab_activity">Активность</string>
-</resources>
+
     <string name="day_hc_unavailable">Health Connect недоступен на этом телефоне.</string>
     <string name="day_hc_install_first">Сначала установите Health Connect.</string>
     <string name="day_hc_not_granted">У приложения unstrap нет разрешения на доступ к Health Connect.</string>
@@ -29,3 +31,5 @@
     <string name="day_pull_syncing">Синхронизация браслета</string>
     <string name="day_pull_release">Отпустите, чтобы синхронизировать браслет</string>
     <string name="day_pull_pull">Потяните вниз для синхронизации браслета</string>
+
+</resources>
