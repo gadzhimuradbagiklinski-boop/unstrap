@@ -1,0 +1,53 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <string name="glow_recovery_title">Восстановление</string>
+    <string name="glow_recovery_about">О восстановлении</string>
+    <string name="glow_recovery_scored_each_morning">Оценка восстановления появится после синхронизации сна за прошлую ночь.</string>
+    <string name="glow_recovery_yesterday">Вчера</string>
+    <string name="glow_recovery_what_drove">Что повлияло на оценку</string>
+    <string name="glow_recovery_driver_hrv">%1$d мс, ваша норма — %2$d</string>
+    <string name="glow_recovery_driver_resting">%1$d уд/мин, ваша норма — %2$d</string>
+    <string name="glow_recovery_driver_resting_alone">%1$d уд/мин</string>
+    <string name="glow_recovery_drivers_all">Все: %1$d</string>
+    <string name="glow_recovery_waiting_night">Ожидание ночных данных</string>
+    <string name="glow_recovery_drivers_waiting">Здесь будет отображаться каждое утро</string>
+
+    <string name="glow_recovery_energy">Энергия</string>
+    <string name="glow_recovery_now">Сейчас</string>
+    <string name="glow_recovery_charge_at_start">%1$d в начале дня</string>
+    <string name="glow_recovery_charge_at_waking">%1$d при пробуждении</string>
+    <string name="glow_recovery_recharged">Восполнено</string>
+    <string name="glow_recovery_drained">Потрачено</string>
+    <string name="glow_recovery_overnight">За ночь: %1$d → %2$d</string>
+
+    <string name="glow_recovery_skin_temperature">Температура кожи</string>
+    <string name="glow_recovery_breathing_rate">Частота дыхания</string>
+    <string name="glow_recovery_blood_oxygen">Кислород в крови</string>
+    <string name="glow_recovery_stress">Стресс</string>
+    <string name="glow_recovery_body_signals">Показатели организма</string>
+
+    <string name="glow_recovery_week_average">Среднее за последние 7 дней</string>
+    <string name="glow_recovery_no_scores">Нет оценок</string>
+    <string name="glow_recovery_in_last_7_days">За последние 7 дней</string>
+    <string name="glow_recovery_this_morning">сегодня утром</string>
+    <string name="glow_recovery_that_morning">тем утром</string>
+    <string name="glow_recovery_strap_estimate">Оценка браслета</string>
+    <string name="glow_recovery_none_week">За последние 7 дней оценок восстановления пока нет.</string>
+    <string name="glow_recovery_waiting">Ожидание</string>
+    <string name="glow_recovery_after_first_night">После первой ночи</string>
+    <string name="glow_recovery_needs_heart_rate">Необходимо несколько часов измерений пульса</string>
+    <string name="glow_recovery_at_time">в %1$s</string>
+    <string name="glow_recovery_now_lower">сейчас</string>
+    <string name="glow_recovery_end_of_day">в конце дня</string>
+    <string name="glow_recovery_at_start">В начале дня</string>
+    <string name="glow_recovery_at_waking">При пробуждении</string>
+    <string name="glow_recovery_highest">Максимум</string>
+    <string name="glow_recovery_lowest">Минимум</string>
+    <string name="glow_recovery_last_night">Прошлая ночь</string>
+    <string name="glow_recovery_no_sleep">Данные о сне отсутствуют</string>
+    <string name="glow_recovery_asleep">Сон</string>
+    <string name="glow_recovery_temp_change">%1$s относительно вашей нормы</string>
+
+</resources>
