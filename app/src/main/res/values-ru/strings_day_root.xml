@@ -5,3 +5,27 @@
     <string name="day_tab_sleep">Сон</string>
     <string name="day_tab_activity">Активность</string>
 </resources>
+    <string name="day_hc_unavailable">Health Connect недоступен на этом телефоне.</string>
+    <string name="day_hc_install_first">Сначала установите Health Connect.</string>
+    <string name="day_hc_not_granted">У приложения unstrap нет разрешения на доступ к Health Connect.</string>
+
+    <string name="day_bluetooth_required">Приложению unstrap требуется разрешение «Устройства поблизости» для подключения к вашему браслету.</string>
+    <string name="day_bluetooth_required_location">Приложению unstrap требуется доступ к местоположению для поиска браслета. Приложение не использует данные о вашем местоположении.</string>
+    <string name="day_location_declined">Без доступа к местоположению расстояние рассчитывается по количеству шагов браслета.</string>
+
+    <string name="day_nearby_title">Разрешить доступ к устройствам поблизости</string>
+    <string name="day_nearby_text">Приложению unstrap нужен доступ к устройствам поблизости, чтобы найти браслет и подключиться к нему. Android больше не будет запрашивать разрешение. Включите его в настройках unstrap в разделе «Разрешения».</string>
+    <string name="day_nearby_title_location">Разрешить доступ к местоположению</string>
+    <string name="day_nearby_text_location">На Android 11 приложению unstrap нужен доступ к местоположению, чтобы найти браслет и подключиться к нему. Приложение не использует данные о вашем местоположении. Android больше не будет запрашивать разрешение. Включите его в настройках unstrap в разделе «Разрешения».</string>
+    <string name="day_nearby_open_settings">Открыть настройки</string>
+    <string name="day_nearby_not_now">Не сейчас</string>
+    <string name="day_location_blocked_text">Для тренировок с GPS необходим доступ к местоположению. Android больше не будет запрашивать разрешение. Включите его в настройках unstrap в разделе «Разрешения».</string>
+
+    <string name="day_notifications_blocked_title">Разрешить уведомления</string>
+    <string name="day_notifications_blocked_text">Приложение unstrap показывает состояние тренировки и браслета в виде уведомления. Android больше не будет запрашивать разрешение. Включите его в настройках unstrap в разделе «Уведомления».</string>
+
+    <string name="day_pull_sync_failed">Не удалось синхронизировать данные. <xliff:g id="data_on_strap" example="Your data is still on the strap.">%1$s</xliff:g></string>
+    <string name="day_pull_not_connected">Браслет не подключён.</string>
+    <string name="day_pull_syncing">Синхронизация браслета</string>
+    <string name="day_pull_release">Отпустите, чтобы синхронизировать браслет</string>
+    <string name="day_pull_pull">Потяните вниз для синхронизации браслета</string>
