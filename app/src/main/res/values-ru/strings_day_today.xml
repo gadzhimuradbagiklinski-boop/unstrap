@@ -102,3 +102,50 @@
     <string name="day_rating_low">Низкий уровень</string>
 
 </resources>
+    <plurals name="day_chip_charging_description">
+        <item quantity="one">Браслет заряжается, уровень батареи — %1$d%%</item>
+        <item quantity="few">Браслет заряжается, уровень батареи — %1$d%%</item>
+        <item quantity="many">Браслет заряжается, уровень батареи — %1$d%%</item>
+        <item quantity="other">Браслет заряжается, уровень батареи — %1$d%%</item>
+    </plurals>
+
+    <plurals name="day_chip_battery_low_description">
+        <item quantity="one">Браслет подключён, низкий заряд батареи — %1$d%%</item>
+        <item quantity="few">Браслет подключён, низкий заряд батареи — %1$d%%</item>
+        <item quantity="many">Браслет подключён, низкий заряд батареи — %1$d%%</item>
+        <item quantity="other">Браслет подключён, низкий заряд батареи — %1$d%%</item>
+    </plurals>
+
+    <plurals name="day_chip_battery_description">
+        <item quantity="one">Браслет подключён, заряд батареи — %1$d%%</item>
+        <item quantity="few">Браслет подключён, заряд батареи — %1$d%%</item>
+        <item quantity="many">Браслет подключён, заряд батареи — %1$d%%</item>
+        <item quantity="other">Браслет подключён, заряд батареи — %1$d%%</item>
+    </plurals>
+
+    <plurals name="day_ago_days">
+        <item quantity="one">%1$d день назад</item>
+        <item quantity="few">%1$d дня назад</item>
+        <item quantity="many">%1$d дней назад</item>
+        <item quantity="other">%1$d дня назад</item>
+    </plurals>
+
+    <string name="day_stress_counts_from_calm" tools:ignore="PluralsCandidate">Стресс рассчитывается от уровня %1$d: на %2$d выше вашего спокойного уровня %3$d за последние %4$s.</string>
+
+    <plurals name="day_stress_last_days">
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дня</item>
+        <item quantity="many">%1$d дней</item>
+        <item quantity="other">%1$d дня</item>
+    </plurals>
+
+    <string name="day_stress_counts_for_now" tools:ignore="PluralsCandidate">Пока стресс рассчитывается от уровня %1$d. После ещё %2$s ношения браслета показатель будет адаптирован к вашему личному уровню спокойствия.</string>
+
+    <plurals name="day_stress_more_days">
+        <item quantity="one">ещё %1$d день</item>
+        <item quantity="few">ещё %1$d дня</item>
+        <item quantity="many">ещё %1$d дней</item>
+        <item quantity="other">ещё %1$d дня</item>
+    </plurals>
+
+    <string name="day_stress_counts_until" tools:ignore="PluralsCandidate">Пока стресс рассчитывается от уровня %1$d — до тех пор, пока не накопится достаточно спокойных показаний для определения вашего личного уровня.</string>
