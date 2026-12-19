@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <string name="core_recovery_quality_hrv">Вариабельность пульса: %1$d мс здесь, %2$d мс по данным браслета</string>
+    <string name="core_recovery_quality_rhr">Пульс в покое: %1$d уд/мин здесь, %2$d уд/мин по данным браслета</string>
+    <string name="core_recovery_cause_hard_day">интенсивная тренировочная нагрузка</string>
+
+    <string name="core_regularity_irregular">Нерегулярный</string>
+    <string name="core_regularity_fair">Умеренный</string>
+    <string name="core_regularity_regular">Регулярный</string>
+    <string name="core_regularity_very_regular">Очень регулярный</string>
+
+</resources>
