@@ -65,9 +65,10 @@
 
     <string name="day_sleep_naps_label_today">дневной сон сегодня</string>
     <string name="day_sleep_naps_label_that_day">дневной сон в этот день</string>
-    <string name="day_sleep_naps_one">%1$s</string>
+    <string name="day_sleep_no_naps">Нет дневного сна</string>
     <string name="day_sleep_no_naps_today">Сегодня не зарегистрирован</string>
     <string name="day_sleep_no_naps_that_day">В этот день не зарегистрирован</string>
+    <string name="day_sleep_naps_one">%1$s</string>
     <string name="day_sleep_naps_many">%1$s, всего %2$s.</string>
     <string name="day_sleep_nap_heart">Минимум %1$d уд/мин, среднее %2$d уд/мин.</string>
     <string name="day_sleep_nap_no_stages">Браслет не записал фазы этого дневного сна.</string>
