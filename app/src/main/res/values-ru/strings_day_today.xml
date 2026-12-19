@@ -1,0 +1,105 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <string name="day_score_recovery">Восстановление</string>
+    <string name="day_score_energy">Энергия</string>
+    <string name="day_score_sleep">Оценка сна</string>
+    <string name="day_score_regularity">Регулярность сна</string>
+    <string name="day_score_naps">Дневной сон</string>
+    <string name="day_score_heart_points">Баллы здоровья сердца</string>
+    <string name="day_score_active_minutes">Минуты активности</string>
+    <string name="day_score_load">Нагрузка</string>
+    <string name="day_score_vo2max">VO₂ max</string>
+    <string name="day_score_recover">Время восстановления</string>
+    <string name="day_score_calories">Калории</string>
+    <string name="day_score_distance">Расстояние</string>
+
+    <string name="day_card_suggestion">Обнаруженная тренировка</string>
+    <string name="day_card_alerts">Сообщения браслета</string>
+    <string name="day_card_check_in">Как вы себя чувствуете?</string>
+    <string name="day_card_body_morning">Ваше состояние сегодня утром</string>
+    <string name="day_card_last_night">Прошлая ночь</string>
+    <string name="day_card_heart_rate">Пульс</string>
+    <string name="day_card_stress">Стресс</string>
+    <string name="day_card_activity">Шаги</string>
+    <string name="day_card_recovery">Восстановление</string>
+    <string name="day_card_charge">Энергия</string>
+    <string name="day_card_recover">Восстановление</string>
+    <string name="day_card_load">Нагрузка</string>
+    <string name="day_card_workout">Тренировка</string>
+    <string name="day_card_week">Ваша неделя</string>
+    <string name="day_card_habit_age">Возраст привычек</string>
+    <string name="day_card_start_workout">Начать тренировку</string>
+
+    <string name="day_pair_ready">Поместите браслет на зарядное устройство рядом с телефоном.</string>
+    <string name="day_pair_searching">Поиск браслета поблизости.</string>
+    <string name="day_pair_found">Браслет найден. Выберите его для подключения.</string>
+    <string name="day_pair_connecting">Подключение к браслету. Держите его рядом.</string>
+    <string name="day_pair_connected">Подключено. Начинается первая синхронизация.</string>
+    <string name="day_pair_failed">Не удалось подключиться. Закройте Zepp в настройках приложений телефона и попробуйте снова.</string>
+    <string name="day_pair_key_rejected">Браслет отклонил подключение. Откройте раздел браслета и повторите подключение.</string>
+
+    <string name="day_first_score">Первая оценка</string>
+    <string name="day_partial_day">Неполный день</string>
+    <string name="day_partial_line_today">Браслет записал данные за %1$s из %2$s на данный момент.</string>
+    <string name="day_partial_line">Браслет записал данные за %1$s этого дня.</string>
+    <string name="day_partial_meaning">Браслет носили только часть дня, поэтому итоговые показатели ниже.</string>
+    <string name="day_partial_lowers_title">На что это влияет</string>
+    <string name="day_partial_lowers">Шаги, калории и энергия учитываются только за время ношения браслета. Во время зарядки подсчёт также приостанавливается.</string>
+    <string name="day_partial_when_title">Когда день считается неполным</string>
+    <string name="day_partial_when">Если браслет носили менее %1$s за день.</string>
+
+    <string name="day_up_to">Данные до %1$s</string>
+    <string name="day_stuck_last_night_title">Прошлая ночь</string>
+    <string name="day_stuck_last_night">Данные за прошлую ночь ещё находятся в браслете.</string>
+    <string name="day_stuck_keep_near">Держите браслет рядом с телефоном — данные синхронизируются.</string>
+    <string name="day_stuck_not_synced_title">Нет синхронизации</string>
+    <string name="day_stuck_data_since">Данные с %1$s ещё находятся в браслете.</string>
+    <string name="day_last_tried">Последняя попытка: %1$s</string>
+    <string name="day_recovery_failed">Не удалось рассчитать восстановление за сегодня.</string>
+    <string name="day_charge_failed">Не удалось рассчитать энергию за сегодня.</string>
+    <string name="day_failed_short">Не удалось рассчитать</string>
+    <string name="day_try_again">Повторить</string>
+    <string name="day_waiting_last_night">Ожидание данных за прошлую ночь</string>
+    <string name="day_data_on_strap">Ваши данные по-прежнему находятся в браслете.</string>
+
+    <string name="day_chip_not_paired">Не подключён</string>
+    <string name="day_chip_not_paired_description">Браслет не подключён</string>
+    <string name="day_chip_connecting">Подключение</string>
+    <string name="day_chip_connected">Подключено</string>
+    <string name="day_chip_connecting_description">Подключение к браслету</string>
+    <string name="day_chip_last_seen_description">Последний раз браслет был обнаружен: %1$s</string>
+    <string name="day_chip_not_connected">Нет связи</string>
+    <string name="day_chip_not_connected_description">Браслет не подключён</string>
+    <string name="day_chip_charging">Зарядка: %1$d%%</string>
+    <string name="day_chip_not_synced">Нет синхронизации</string>
+    <string name="day_chip_not_synced_description">Браслет подключён, но данные не синхронизированы</string>
+    <string name="day_chip_connected_description">Браслет подключён</string>
+    <string name="day_chip_battery">%1$d%%</string>
+
+    <string name="day_ago_now">Только что</string>
+    <string name="day_ago_minutes">%1$d мин. назад</string>
+    <string name="day_ago_hours">%1$d ч назад</string>
+
+    <string name="day_header_you">Профиль</string>
+    <string name="day_header_you_update">Профиль, доступна новая версия</string>
+    <string name="day_header_open_you">Открыть профиль</string>
+    <string name="day_header_all_metrics">Все показатели</string>
+    <string name="day_header_open_all_metrics">Открыть все показатели</string>
+    <string name="day_header_pick_day">Выбрать день</string>
+    <string name="day_header_day_description">%1$s, %2$s</string>
+    <string name="day_header_open_strap">Открыть настройки браслета</string>
+
+    <string name="day_calendar_previous_month">Предыдущий месяц</string>
+    <string name="day_calendar_next_month">Следующий месяц</string>
+    <string name="day_calendar_has_data">Есть данные</string>
+    <string name="day_calendar_today">Сегодня</string>
+    <string name="day_calendar_go_to_today">Перейти к сегодняшнему дню</string>
+
+    <string name="day_rating_very_good">Отлично</string>
+    <string name="day_rating_good">Хорошо</string>
+    <string name="day_rating_fair">Нормально</string>
+    <string name="day_rating_low">Низкий уровень</string>
+
+</resources>
