@@ -1,140 +1,112 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
 
-    <!-- Вкладка активности -->
-    <string name="glow_activity_active_minutes">Активные минуты</string>
-    <string name="glow_activity_heart_points">Баллы активности</string>
-    <string name="glow_activity_start_workout">Начать тренировку</string>
-    <string name="glow_activity_all_sports">Все виды спорта</string>
-    <string name="glow_activity_steps">Шаги</string>
-    <string name="glow_activity_goal">Цель <xliff:g id="goal">%1$s</xliff:g></string>
-    <string name="glow_activity_load">Нагрузка</string>
-    <string name="glow_activity_load_today">сегодня</string>
-    <string name="glow_activity_load_that_day">за тот день</string>
-    <string name="glow_activity_today">Сегодня</string>
-    <string name="glow_activity_so_far">На данный момент</string>
-    <string name="glow_activity_vo2max">VO2 max</string>
-    <string name="glow_activity_vo2max_from_workouts">По вашим тренировкам</string>
-    <string name="glow_activity_vo2max_band"><xliff:g id="band">%1$s</xliff:g> для вашего возраста</string>
-    <string name="glow_activity_vo2max_estimated">Расчёт по данным профиля</string>
-    <string name="glow_activity_vo2max_after_workout">После тренировки</string>
-    <string name="glow_activity_time_to_recover">Время восстановления</string>
-    <string name="glow_activity_no_recent_workout">Нет недавних тренировок</string>
-    <string name="glow_activity_calories">Калории</string>
-    <string name="glow_activity_add_profile_to_see">Укажите возраст, вес и рост</string>
-    <string name="glow_activity_distance">Расстояние</string>
-    <string name="glow_activity_workouts">Тренировки</string>
-    <plurals name="glow_activity_this_day">
-        <item quantity="one">%d за этот день</item>
-        <item quantity="few">%d за этот день</item>
-        <item quantity="many">%d за этот день</item>
-        <item quantity="other">%d за этот день</item>
+    <!-- Шаги -->
+    <string name="core_activity_pace_more_now">Шагов больше обычного на данный момент</string>
+    <string name="core_activity_pace_about_now">Примерно столько же, сколько обычно на данный момент</string>
+    <string name="core_activity_pace_fewer_now">Шагов меньше обычного на данный момент</string>
+
+    <string name="core_activity_pace_more_day">Больше, чем обычно за день</string>
+    <string name="core_activity_pace_about_day">Примерно как в обычный день</string>
+    <string name="core_activity_pace_fewer_day">Меньше, чем обычно за день</string>
+
+    <string name="core_activity_goal_met">Цель достигнута</string>
+    <string name="core_activity_goal_share"><xliff:g id="percent" example="62">%1$d</xliff:g>%% от цели</string>
+
+    <string name="core_activity_line_more_now"><xliff:g id="share" example="62% от цели">%1$s</xliff:g>, опережаете свой обычный темп</string>
+    <string name="core_activity_line_about_now"><xliff:g id="share" example="62% от цели">%1$s</xliff:g>, соответствуете обычному темпу</string>
+    <string name="core_activity_line_fewer_now"><xliff:g id="share" example="62% от цели">%1$s</xliff:g>, отстаёте от обычного темпа</string>
+    <string name="core_activity_line_more_day"><xliff:g id="share" example="Цель достигнута">%1$s</xliff:g>, больше обычного за день</string>
+    <string name="core_activity_line_about_day"><xliff:g id="share" example="Цель достигнута">%1$s</xliff:g>, примерно как обычно за день</string>
+    <string name="core_activity_line_fewer_day"><xliff:g id="share" example="Цель достигнута">%1$s</xliff:g>, меньше обычного за день</string>
+
+    <string name="core_activity_hour_label">шагов, с <xliff:g id="from" example="09:00">%1$s</xliff:g> до <xliff:g id="to" example="10:00">%2$s</xliff:g></string>
+
+    <!-- Баллы активности сердца -->
+    <string name="core_activity_points_at_aim">Цель достигнута</string>
+    <string name="core_activity_points_week_met">Главное — удерживать результат на уровне <xliff:g id="aim" example="100">%1$d</xliff:g> баллов или выше каждую неделю.</string>
+    <string name="core_activity_points_week_to_go">Осталось <xliff:g id="left" example="36">%1$d</xliff:g> до цели <xliff:g id="aim" example="100">%2$d</xliff:g>.</string>
+
+    <plurals name="core_activity_points_drop_off">
+        <item quantity="one">Завтра перестанет учитываться <xliff:g id="points" example="1">%1$d</xliff:g> балл за <xliff:g id="day" example="четверг">%2$s</xliff:g>.</item>
+        <item quantity="other">Завтра перестанут учитываться <xliff:g id="points" example="12">%1$d</xliff:g> баллов за <xliff:g id="day" example="четверг">%2$s</xliff:g>.</item>
     </plurals>
-    <string name="glow_activity_no_workouts">Пока нет тренировок</string>
-    <string name="glow_activity_no_workouts_note">Здесь будут отображаться записанные тренировки</string>
-    <string name="glow_activity_add_workout">Добавить тренировку вручную</string>
-    <string name="glow_activity_all_workouts">Все тренировки</string>
-    <string name="glow_activity_suggestion">Похоже на тренировку</string>
-    <string name="glow_activity_suggestion_line"><xliff:g id="times">%1$s</xliff:g>, преимущественно зона <xliff:g id="zone">%2$d</xliff:g>, средний пульс <xliff:g id="bpm">%3$d</xliff:g> уд/мин</string>
-    <string name="glow_activity_not_a_workout">Это не тренировка</string>
 
-    <!-- Баллы активности -->
-    <string name="glow_activity_points_week_average">баллов в неделю в среднем</string>
-    <string name="glow_activity_no_points">Нет баллов</string>
-    <string name="glow_activity_last_30_days">За последние 30 дней</string>
-    <string name="glow_activity_points_last_7_days">баллов за последние 7 дней</string>
-    <string name="glow_activity_no_points_yet">Баллов пока нет</string>
-    <string name="glow_activity_no_heart_points_week">За последние 7 дней баллы активности ещё не начислялись.</string>
-    <string name="glow_activity_no_heart_points_month">За последние 30 дней баллы активности ещё не начислялись.</string>
-    <string name="glow_activity_week_total_on">Всего за 7 дней, <xliff:g id="day">%1$s</xliff:g></string>
+    <string name="core_activity_points_earned">баллов получено, <xliff:g id="day" example="20 окт, вт">%1$s</xliff:g></string>
+    <string name="core_activity_points_month_under" tools:ignore="PluralsCandidate">За последние 30 дней показатель ни разу не достиг <xliff:g id="aim" example="100">%1$d</xliff:g>: от <xliff:g id="lowest" example="40">%2$d</xliff:g> до <xliff:g id="highest" example="96">%3$d</xliff:g>.</string>
+    <string name="core_activity_points_month_all">За последние 30 дней показатель достигал <xliff:g id="aim" example="100">%1$d</xliff:g> или выше каждый день, когда были данные.</string>
+
+    <plurals name="core_activity_points_month_some">
+        <item quantity="one">Показатель достигал <xliff:g id="aim" example="100">%1$d</xliff:g> или выше в <xliff:g id="days_at_aim" example="12">%2$d</xliff:g> из <xliff:g id="days" example="30">%3$d</xliff:g> дня за последние 30 дней.</item>
+        <item quantity="other">Показатель достигал <xliff:g id="aim" example="100">%1$d</xliff:g> или выше в <xliff:g id="days_at_aim" example="12">%2$d</xliff:g> из <xliff:g id="days" example="30">%3$d</xliff:g> дней за последние 30 дней.</item>
+    </plurals>
 
     <!-- Активные минуты -->
-    <string name="glow_activity_needs_steps_heart">Нужны данные о шагах и пульсе с браслета</string>
-    <string name="glow_activity_minutes_last_7_days">минут за последние 7 дней</string>
-    <string name="glow_activity_minutes">минут</string>
-    <string name="glow_activity_minutes_on">минут, <xliff:g id="day">%1$s</xliff:g></string>
+    <string name="core_activity_active_goal_met">Цель достигнута</string>
+    <string name="core_activity_active_week_at">Вы достигли цели — <xliff:g id="target" example="150">%1$d</xliff:g> минут.</string>
+    <string name="core_activity_active_week_past" tools:ignore="PluralsCandidate">На <xliff:g id="over" example="10">%1$d</xliff:g> минут больше цели в <xliff:g id="target" example="150">%2$d</xliff:g> минут.</string>
+    <string name="core_activity_active_week_to_go">До цели <xliff:g id="target" example="150">%2$d</xliff:g> минут осталось <xliff:g id="left" example="54">%1$d</xliff:g>.</string>
+
+    <plurals name="core_activity_minutes">
+        <item quantity="one"><xliff:g id="minutes" example="1">%1$d</xliff:g> минута</item>
+        <item quantity="other"><xliff:g id="minutes" example="20">%1$d</xliff:g> минут</item>
+    </plurals>
+
+    <string name="core_activity_active_none_today">Сегодня пока нет активных минут.</string>
+    <string name="core_activity_active_none_day">В этот день активных минут не было.</string>
+    <string name="core_activity_active_brisk_today">Сегодня уже накоплено <xliff:g id="minutes" example="20 минут">%1$s</xliff:g> умеренной активности.</string>
+    <string name="core_activity_active_brisk_day">В этот день — <xliff:g id="minutes" example="20 минут">%1$s</xliff:g> умеренной активности.</string>
+    <string name="core_activity_active_hard_today">Сегодня уже накоплено <xliff:g id="minutes" example="4 минуты">%1$s</xliff:g> интенсивной активности.</string>
+    <string name="core_activity_active_hard_day">В этот день — <xliff:g id="minutes" example="4 минуты">%1$s</xliff:g> интенсивной активности.</string>
+    <string name="core_activity_active_both_today">Сегодня уже накоплено: умеренная активность — <xliff:g id="brisk" example="20 минут">%1$s</xliff:g>, интенсивная — <xliff:g id="hard" example="4 минуты">%2$s</xliff:g>.</string>
+    <string name="core_activity_active_both_day">В этот день: умеренная активность — <xliff:g id="brisk" example="20 минут">%1$s</xliff:g>, интенсивная — <xliff:g id="hard" example="4 минуты">%2$s</xliff:g>.</string>
 
     <!-- Нагрузка -->
-    <string name="glow_activity_needs_heart_day">Нужны данные о пульсе за день</string>
-    <plurals name="glow_activity_load_average">
-        <item quantity="one">в среднем за день, за последний %d день</item>
-        <item quantity="few">в среднем за день, за последние %d дня</item>
-        <item quantity="many">в среднем за день, за последние %d дней</item>
-        <item quantity="other">в среднем за день, за последние %d дня</item>
+    <string name="core_activity_usual_band">Ваш обычный диапазон: от <xliff:g id="low" example="30">%1$d</xliff:g> до <xliff:g id="high" example="50">%2$d</xliff:g></string>
+    <string name="core_activity_load_long_run_today">Сегодня ваша пробежка была на <xliff:g id="percent" example="25">%1$d</xliff:g>%% длиннее самой продолжительной пробежки за предыдущий месяц. Если увеличивать длительность одной пробежки более чем на 10%% за раз, риск травмы возрастает. Увеличивайте нагрузку постепенно.</string>
+    <string name="core_activity_load_long_run_day">В этот день пробежка была на <xliff:g id="percent" example="25">%1$d</xliff:g>%% длиннее самой продолжительной пробежки за предыдущий месяц. Если увеличивать длительность одной пробежки более чем на 10%% за раз, риск травмы возрастает. Увеличивайте нагрузку постепенно.</string>
+    <string name="core_activity_load_learning">Ваш обычный уровень нагрузки определится после недели ношения устройства.</string>
+    <string name="core_activity_load_harder_today">Сегодня нагрузка уже не ниже, чем в <xliff:g id="percent" example="72">%1$d</xliff:g>%% дней за последние 3 месяца.</string>
+    <string name="core_activity_load_harder_day">В этот день нагрузка была не ниже, чем в <xliff:g id="percent" example="72">%1$d</xliff:g>%% дней за последние 3 месяца.</string>
+    <string name="core_activity_load_easier_today">Сегодня нагрузка пока ниже, чем в <xliff:g id="percent" example="60">%1$d</xliff:g>%% дней за последние 3 месяца.</string>
+    <string name="core_activity_load_easier_day">В этот день нагрузка была ниже, чем в <xliff:g id="percent" example="60">%1$d</xliff:g>%% дней за последние 3 месяца.</string>
+    <string name="core_activity_balance_building">За последние 7 дней нагрузка значительно выше обычной — вы наращиваете нагрузку.</string>
+    <string name="core_activity_balance_easing">За последние 7 дней нагрузка значительно ниже обычной — вы снижаете нагрузку.</string>
+    <string name="core_activity_balance_steady">За последние 7 дней нагрузка близка к обычной — стабильный период.</string>
+    <string name="core_activity_span_none_week">За последние 7 дней не было дней с нагрузкой выше обычной.</string>
+    <string name="core_activity_span_none_month">За последние 30 дней не было дней с нагрузкой выше обычной.</string>
+    <string name="core_activity_span_one_week">За последние 7 дней был один день с нагрузкой выше обычной.</string>
+    <string name="core_activity_span_one_month">За последние 30 дней был один день с нагрузкой выше обычной.</string>
+
+    <plurals name="core_activity_span_days_week">
+        <item quantity="one"><xliff:g id="days" example="1">%1$d</xliff:g> день с нагрузкой выше обычной за последние 7 дней.</item>
+        <item quantity="other"><xliff:g id="days" example="3">%1$d</xliff:g> дня с нагрузкой выше обычной за последние 7 дней.</item>
     </plurals>
-    <plurals name="glow_activity_in_last_days">
-        <item quantity="one">За последний %d день</item>
-        <item quantity="few">За последние %d дня</item>
-        <item quantity="many">За последние %d дней</item>
-        <item quantity="other">За последние %d дня</item>
+
+    <plurals name="core_activity_span_days_month">
+        <item quantity="one"><xliff:g id="days" example="1">%1$d</xliff:g> день с нагрузкой выше обычной за последние 30 дней.</item>
+        <item quantity="other"><xliff:g id="days" example="8">%1$d</xliff:g> дней с нагрузкой выше обычной за последние 30 дней.</item>
     </plurals>
-    <plurals name="glow_activity_no_load">
-        <item quantity="one">За последний %d день данных о нагрузке пока нет.</item>
-        <item quantity="few">За последние %d дня данных о нагрузке пока нет.</item>
-        <item quantity="many">За последние %d дней данных о нагрузке пока нет.</item>
-        <item quantity="other">За последние %d дня данных о нагрузке пока нет.</item>
-    </plurals>
-    <string name="glow_activity_from_workouts">Тренировки</string>
-    <string name="glow_activity_moving_about">Повседневная активность</string>
-    <string name="glow_activity_strain">относительно нормы</string>
-    <string name="glow_activity_this_week">На этой неделе</string>
-    <string name="glow_activity_your_usual">Ваша обычная нагрузка</string>
-    <string name="glow_activity_your_usual_line">Среднее за день, последние 6 недель</string>
-    <string name="glow_activity_last_7_days">Последние 7 дней</string>
-    <string name="glow_activity_last_7_days_line">Среднее за день</string>
-    <string name="glow_activity_strap_weekly_load">Недельная нагрузка по браслету</string>
-    <string name="glow_activity_from_the_strap">По данным браслета</string>
-    <string name="glow_activity_load_you_are_here">Вы здесь, ваша обычная нагрузка — <xliff:g id="usual">%1$d</xliff:g> в день.</string>
+
+    <string name="core_activity_strap_range">Продуктивный диапазон браслета: от <xliff:g id="low" example="120">%1$d</xliff:g> до <xliff:g id="high" example="340">%2$d</xliff:g></string>
 
     <!-- VO2 max -->
-    <string name="glow_activity_vo2max_unit">мл/кг/мин</string>
-    <string name="glow_activity_no_estimate">Нет оценки</string>
-    <string name="glow_activity_where_it_comes_from">Источник данных</string>
-    <string name="glow_activity_day_time"><xliff:g id="day">%1$s</xliff:g>, <xliff:g id="time">%2$s</xliff:g></string>
-    <string name="glow_activity_from_your_profile">По данным профиля</string>
-    <string name="glow_activity_estimated_weekly">Расчёт за неделю</string>
-    <string name="glow_activity_vo2max_you_are_here">Вы здесь: <xliff:g id="band">%1$s</xliff:g> для вашего возраста.</string>
+    <string name="core_activity_vo2_workout">По последней тренировке с подходящими данными.</string>
+    <string name="core_activity_vo2_profile">Оценка рассчитана по вашему профилю и пульсу в покое. Обновляется еженедельно.</string>
 
-    <!-- Восстановление -->
-    <string name="glow_activity_recover_after_workout">После тренировки</string>
-    <string name="glow_activity_recovered">Восстановление завершено</string>
-    <string name="glow_activity_recovered_after">После тренировки «<xliff:g id="sport">%1$s</xliff:g>», <xliff:g id="ended">%2$s</xliff:g></string>
-    <string name="glow_activity_recover_ready">Готовность</string>
-    <plurals name="glow_activity_hours_to_go">
-        <item quantity="one">час до восстановления</item>
-        <item quantity="few">часа до восстановления</item>
-        <item quantity="many">часов до восстановления</item>
-        <item quantity="other">часа до восстановления</item>
-    </plurals>
-    <string name="glow_activity_recent_workouts">Недавние тренировки</string>
-    <string name="glow_activity_none">Нет</string>
-    <string name="glow_activity_on_its_own">Отдельно, <xliff:g id="day">%1$s</xliff:g>, <xliff:g id="time">%2$s</xliff:g></string>
+    <!-- Время восстановления -->
+    <string name="core_activity_ended"><xliff:g id="day" example="вчера">%1$s</xliff:g> в <xliff:g id="time" example="18:30">%2$s</xliff:g></string>
+    <string name="core_activity_recover">Расчёт ведётся от вашей тренировки «<xliff:g id="sport" example="бег">%1$s</xliff:g>», завершившейся <xliff:g id="ended" example="вчера в 18:30">%2$s</xliff:g>.</string>
 
     <!-- Калории -->
-    <string name="glow_activity_needs_profile">Укажите возраст, вес и рост</string>
-    <string name="glow_activity_goal_met">Цель достигнута</string>
-    <string name="glow_activity_no_full_days">Пока нет полных дней</string>
-    <string name="glow_activity_total_kcal">Всего ккал</string>
-    <string name="glow_activity_at_rest">В покое</string>
-    <string name="glow_activity_activity_level">Активность</string>
-    <string name="glow_activity_goal_label">Цель</string>
-    <string name="glow_activity_where_it_came_from">Из чего складывается расход</string>
-    <string name="glow_activity_no_calories">За этот период данных о калориях пока нет.</string>
-    <string name="glow_activity_active_kcal_in_all">Всего активных ккал</string>
-    <string name="glow_activity_total_a_day">Всего за день</string>
-    <string name="glow_activity_by_the_hour">Почасовой расход</string>
-    <string name="glow_activity_legend_walking">Ходьба</string>
-    <string name="glow_activity_legend_everyday">Повседневная активность</string>
-    <string name="glow_activity_legend_rest">Остальное</string>
-    <string name="glow_activity_kcal_week_of">активных ккал в день, неделя с <xliff:g id="date">%1$s</xliff:g></string>
-    <string name="glow_activity_kcal_on">активных ккал, <xliff:g id="day">%1$s</xliff:g></string>
+    <string name="core_activity_calories_at_rest">В состоянии покоя организм расходует около <xliff:g id="kcal" example="1,650">%1$s</xliff:g> ккал в день, без учёта движения.</string>
 
-    <!-- Итоги недели -->
-    <string name="glow_activity_your_week">Ваша неделя</string>
-    <string name="glow_activity_no_steps">Нет шагов</string>
-    <string name="glow_activity_steps_on">шагов, <xliff:g id="day">%1$s</xliff:g></string>
-    <string name="glow_activity_asleep_a_night">Среднее время сна</string>
-    <string name="glow_activity_day_by_day">По дням</string>
-    <string name="glow_activity_active_min_short">Актив. мин.</string>
+    <!-- Расстояние -->
+    <string name="core_activity_distance_from_steps">км, по количеству шагов</string>
+    <string name="core_activity_distance_from_steps_mi">мили, по количеству шагов</string>
+    <string name="core_activity_distance_from_strap">км, по данным браслета</string>
+    <string name="core_activity_distance_from_strap_mi">мили, по данным браслета</string>
+    <string name="core_activity_distance_steps_today">Сегодня пройдено более <xliff:g id="steps" example="8,432">%1$s</xliff:g> шагов.</string>
+    <string name="core_activity_distance_steps_day">В этот день пройдено более <xliff:g id="steps" example="8,432">%1$s</xliff:g> шагов.</string>
 
 </resources>
